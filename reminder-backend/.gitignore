@@ -1,0 +1,4 @@
+src/serviceAccountKey.json
+.env
+logs/
+node_modules/
